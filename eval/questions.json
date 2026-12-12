@@ -1,12 +1,17 @@
 [
-  {"question": "voice agent là cái gì vậy", "expect": "Voice agent là gì?"},
-  {"question": "pipeline cascade hoạt động ra sao", "expect": "Pipeline cascade STT LLM TTS hoạt động như thế nào?"},
-  {"question": "STT là gì", "expect": "Speech-to-Text STT là gì?"},
-  {"question": "tổng hợp giọng nói text to speech", "expect": "Text-to-Speech TTS là gì?"},
-  {"question": "VAD dùng để làm gì", "expect": "VAD phát hiện giọng nói là gì?"},
-  {"question": "do tre cua voice agent", "expect": "Độ trễ latency trong voice agent là gì?"},
-  {"question": "cách giảm độ trễ cho bot", "expect": "Làm sao để giảm độ trễ?"},
-  {"question": "ngắt lời bot khi nó đang nói", "expect": "Barge-in hay ngắt lời là gì?"},
-  {"question": "giá vàng hôm nay bao nhiêu", "expect": null},
-  {"question": "thời tiết Hà Nội ngày mai", "expect": null}
+  {"question": "python import Path tu thu vien nao vay", "expect": "Import Path từ thư viện pathlib thế nào?"},
+  {"question": "để ghép mấy đoạn đường dẫn thì xài joinpath được không", "expect": "Nối các đoạn đường dẫn bằng dấu gạch chéo hoặc joinpath thế nào?"},
+  {"question": "cwd lấy vị trí mình đang chạy code phải không", "expect": "Lấy thư mục làm việc hiện tại với cwd thế nào?"},
+  {"question": "cai stem voi suffix cua archive.tar.gz khac nhau sao", "expect": "Lấy đuôi mở rộng và tên gốc của tệp bằng suffix và stem thế nào?"},
+  {"question": "doi duoi sang json bang with suffix duoc khong", "expect": "Đổi phần mở rộng của đường dẫn bằng with_suffix thế nào?"},
+  {"question": "resolve để biết đường dẫn đầy đủ được không", "expect": "Chuyển đường dẫn tương đối thành tuyệt đối với resolve thế nào?"},
+  {"question": "nhìn sao biết nó là folder hay file, is dir hay is file", "expect": "Phân biệt tệp thường và thư mục bằng is_file và is_dir thế nào?"},
+  {"question": "mkdir có tạo luôn mấy folder cấp trên bị thiếu không", "expect": "Dùng mkdir để tạo thư mục cha, kể cả folder cấp trên còn thiếu, thế nào?"},
+  {"question": "mình xài read text để mở file có tiếng Việt sao", "expect": "Đọc toàn bộ tệp văn bản UTF-8 bằng read_text thế nào?"},
+  {"question": "write text có làm mất chữ cũ trong file không", "expect": "Ghi đè tệp văn bản bằng write_text thế nào?"},
+  {"question": "muon append vao cuoi file giu lai chu cu", "expect": "Nối thêm văn bản vào cuối tệp bằng open chế độ append thế nào?"},
+  {"question": "dùng rglob quét csv trong tất cả folder nhỏ sao", "expect": "Dùng rglob quét tệp CSV đệ quy qua các thư mục con thế nào?"},
+  {"question": "Hà Nội ngày mai có mưa không?", "expect": null},
+  {"question": "Nay giá vàng bao nhiêu một chỉ?", "expect": null},
+  {"question": "Ai vô địch World Cup năm 2022?", "expect": null}
 ]
