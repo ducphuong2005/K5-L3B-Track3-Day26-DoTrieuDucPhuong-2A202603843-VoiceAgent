@@ -7,11 +7,16 @@ Hỏi bằng **giọng nói** toàn bộ câu trong `eval/questions.json` (cấu
 
 ## 1. Retrieval offline
 
-Dán kết quả dòng cuối của `voice-agent eval`:
+Kết quả `voice-agent eval` tại CP3 với `KB_MIN_SCORE=0.2`:
 
 ```text
-TODO
+Retrieval accuracy: 100% (15/15)
 ```
+
+12/12 câu trong phạm vi tìm đúng mục FAQ đứng đầu. Cả 3 câu có `expect: null`
+đều không có mục đạt ngưỡng. `KB_MIN_SCORE` là điểm tối thiểu để một mục được
+chấp nhận. Tăng ngưỡng có thể bỏ sót mục đúng, còn giảm ngưỡng có thể nhận nhầm
+câu ngoài phạm vi. Chỉ số trên đo khả năng tra cứu từ câu hỏi văn bản.
 
 ## 2. Kết quả bằng giọng nói
 
